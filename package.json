@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "@popperjs/core": "^2.11.8",
     "imagesloaded": "^5.0.0",
     "lightgallery": "^3.0.0",
