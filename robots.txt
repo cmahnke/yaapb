@@ -1,5 +1,7 @@
 User-agent: *
 
+Disallow: /accessibility/
+
 Disallow: /meta/linked-art/index.json
 
 Disallow: /meta/
@@ -22,6 +24,5 @@ Disallow: /*.json$
 Disallow: /*.xml$
 
 Sitemap: https://yaapb.projektemacher.org/sitemap.xml
-
 
 llms-txt: https://yaapb.projektemacher.org/llms.txt

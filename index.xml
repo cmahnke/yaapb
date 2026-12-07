@@ -1073,6 +1073,20 @@
       </item>
     
     <item>
+      <title>Accessibility statement</title>
+      <link>https://yaapb.projektemacher.org/accessibility/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://yaapb.projektemacher.org/accessibility/</guid>
+      <description>&lt;p&gt;As of 1 December 2026&lt;/p&gt;
+&lt;p&gt;The operator of this website strives to make the website accessible. As a purely private, non-commercial project, there is no legal obligation to publish an accessibility statement; this statement is provided voluntarily.&lt;/p&gt;
+&lt;h2 id=&#34;description-of-the-website&#34;&gt;Description of the website&lt;/h2&gt;
+&lt;p&gt;This statement covers websites built with the Projektemacher Base theme (a Hugo theme for blogs and documentation sites) as well as the bundled example site.&lt;/p&gt;
+&lt;h2 id=&#34;conformance-status&#34;&gt;Conformance status&lt;/h2&gt;
+&lt;p&gt;This website is &lt;strong&gt;partially accessible&lt;/strong&gt;. This means that most content meets the requirements, but some areas still have barriers.&lt;/p&gt;</description>
+      </item>
+    
+    <item>
       <title>Expired film</title>
       <link>https://yaapb.projektemacher.org/expired-film/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
